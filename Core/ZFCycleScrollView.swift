@@ -2,7 +2,7 @@
 //  ZFCycleScrollView.swift
 //  ZFCycleScrollView
 //
-//  Created by ZhiFei on 2018/10/12.
+//  Created by project contributors on 2018/10/12.
 //  Copyright © 2018 ZhiFei. All rights reserved.
 //
 
